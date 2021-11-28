@@ -1,4 +1,3 @@
-## Welcome to the Thebestmeal_Spring wiki!
 ## 내일배움캠프 - 이거사조(4팀) [오늘 뭐 먹지?]
 
 ### 🔗 라이브
